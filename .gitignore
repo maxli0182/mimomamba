@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.venv/
+data/
+results/*.json
+_smoke/
+*.npz
+.DS_Store
