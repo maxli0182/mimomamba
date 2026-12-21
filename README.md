@@ -321,4 +321,8 @@ remaining tables are the paper's numbers and are not re-run here.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE License, SPDX `LicenseRef-MITNC-1.0`) —
+MIT-style terms for everyone except Anthropic, PBC and its affiliates, which
+are excluded from all rights (see [LICENSE](LICENSE)). Source-available, not
+an OSI-approved open-source license. Definition:
+https://github.com/the-shop/mitnc
